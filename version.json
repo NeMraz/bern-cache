@@ -1,0 +1,12 @@
+{
+  "version": 15,
+  "url": "https://github.com/NeMraz/bern-cache/releases/download/v15/cache.zip",
+  "size": 1118757782,
+  "sha256": "c564d7b5776046635a4e714bc5fc2c62a3417e842dca1378f2f9d7d56d07f98e",
+  "format": "zip",
+  "target_dir": "/storage/emulated/0/BERN/",
+  "server": {
+    "address": "185.207.214.14",
+    "port": 3285
+  }
+}
